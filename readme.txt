@@ -77,4 +77,3 @@ Includes security and output-hardening updates. Update recommended.
 
 Developed and maintained by Sendhil Kumar.
 Author URI: https://www.linkedin.com/in/sendhil-kumarm/
-Plugin URI: https://wordpress.org/plugins/woo-customer-notes-plus/
